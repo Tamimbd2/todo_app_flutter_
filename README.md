@@ -1,16 +1,21 @@
-# todo
+📌 To-Do App (Flutter)
 
-A new Flutter project.
+A simple and interactive To-Do App built with Flutter.
+It allows users to add, complete, delete, and manage tasks with a clean UI.
 
-## Getting Started
+✨ Features
 
-This project is a starting point for a Flutter application.
+➕ Add new tasks with a dialog box
 
-A few resources to get you started if this is your first Flutter project:
+✅ Mark tasks as completed
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+❌ Delete tasks by swiping
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+📊 See Active and Completed task counts
+
+🎨 Clean and modern UI with Material Design
+
+🔄 Swipe left to delete, swipe right to mark completed
+
+📷 Screenshots
+<img width="1920" height="1080" alt="Add a heading" src="https://github.com/user-attachments/assets/3b607c53-65ab-42be-a928-4261a4381818" />
